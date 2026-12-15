@@ -733,6 +733,11 @@ bool QMicroz::compress(const QString &source_path, const QString &zip_path)
         return false;
     }
 
+    if (QFileInfo(source_path) == QFileInfo(zip_path)) {
+        qWarning() << "QMicroz: Source and output are the same file:" << source_path;
+        return false;
+    }
+
     QMicroz qmz(zip_path, ModeWrite);
 
     return qmz && qmz.addToZip(source_path);
