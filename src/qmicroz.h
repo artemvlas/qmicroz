@@ -266,29 +266,6 @@ public:
     bool operator<<(const BufFile &bufFile) { return addToZip(bufFile); }
     bool operator<<(const BufList &bufList) { return addToZip(bufList); }
 
-
-    /*** OBSOLETE ***/
-    [[deprecated("Use QMicroz::compress(...) instead.")]]
-    static bool compress_here(const QString &path);
-    [[deprecated("Use QMicroz::compress(...) instead.")]]
-    static bool compress_here(const QStringList &paths);
-    [[deprecated("Use QMicroz::compress(...) instead.")]]
-    static bool compress_file(const QString &source_path);
-    [[deprecated("Use QMicroz::compress(...) instead.")]]
-    static bool compress_file(const QString &source_path, const QString &zip_path);
-    [[deprecated("Use QMicroz::compress(...) instead.")]]
-    static bool compress_folder(const QString &source_path);
-    [[deprecated("Use QMicroz::compress(...) instead.")]]
-    static bool compress_folder(const QString &source_path, const QString &zip_path);
-    [[deprecated("Use QMicroz::compress(...) instead.")]]
-    static bool compress_list(const QStringList &paths, const QString &zip_path);
-    [[deprecated("Use QMicroz::compress(...) instead.")]]
-    static bool compress_buf(const BufList &buf_data, const QString &zip_path);
-    [[deprecated("Use QMicroz::compress(...) instead.")]]
-    static bool compress_buf(const QByteArray &data,
-                             const QString &file_name, const QString &zip_path);
-    /*** OBSOLETE ***/
-
 private:
     /* If the <entryName> is not in the <m_zip_entries> list:
      * 1. adds item to the archive using the <addFunc>.

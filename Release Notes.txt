@@ -1,3 +1,7 @@
+QMicroz v0.8
+* Droped deprecated compress_* funcs.
+
+---
 QMicroz v0.7
 * miniz updated to 3.1.2
 * The main class inherits QObject.
